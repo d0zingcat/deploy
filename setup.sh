@@ -30,6 +30,13 @@ echo -n "Dashboard password [default: admin]: "
 read PASSWORD
 PASSWORD=${PASSWORD:-admin}
 
+echo -n "Backend API username [default: admin]: "
+read BACKEND_API_USERNAME
+BACKEND_API_USERNAME=${BACKEND_API_USERNAME:-admin}
+echo -n "Backend API password [default: admin]: "
+read BACKEND_API_PASSWORD
+BACKEND_API_PASSWORD=${BACKEND_API_PASSWORD:-admin}
+
 # Set paths and defaults
 BOTS_PATH=$(pwd)
 
